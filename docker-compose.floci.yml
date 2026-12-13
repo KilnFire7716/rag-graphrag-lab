@@ -1,0 +1,11 @@
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4566:4566"
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"
+    environment:
+      FLOCI_SERVICES_UI_BIND_ADDRESS: "127.0.0.1"

@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "label": "Game",
+      "id": "GME-MAFIA-TOC",
+      "props": {
+        "title": "Mafia: The Old Country",
+        "status": "Steam Library / Deck OLED"
+      }
+    },
+    {
+      "label": "Game",
+      "id": "GME-PHASE10-WEB",
+      "props": {
+        "title": "Phase 10 Online",
+        "status": "Custom Multiplayer Web App"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-HANGAR13",
+      "props": {
+        "name": "Hangar 13",
+        "type": "Studio"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-KILNFIRE",
+      "props": {
+        "name": "KilnFire7716",
+        "type": "Indie / Personal Builder"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-2K",
+      "props": {
+        "name": "2K",
+        "type": "Publisher"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-SELF",
+      "props": {
+        "name": "Self-Published",
+        "type": "Independent"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-STEAM",
+      "props": {
+        "name": "Steam",
+        "category": "PC / Handheld Storefront"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-DECK-OLED",
+      "props": {
+        "name": "Steam Deck OLED",
+        "category": "Handheld"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-LGC2-4K",
+      "props": {
+        "name": "LG C2 OLED 4K Setup",
+        "category": "Living Room Display"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-WEB",
+      "props": {
+        "name": "Web Browser",
+        "category": "Web Runtime"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-ACTION-ADV",
+      "props": {
+        "name": "Action-Adventure"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-CARD-MP",
+      "props": {
+        "name": "Multiplayer Card Game"
+      }
+    },
+    {
+      "label": "Project",
+      "id": "PRJ-PHASE10-ONLINE",
+      "props": {
+        "name": "phase10-online",
+        "stack": "TypeScript, pnpm, Vitest"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "GME-MAFIA-TOC",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-HANGAR13"
+    },
+    {
+      "src": "GME-MAFIA-TOC",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-2K"
+    },
+    {
+      "src": "GME-MAFIA-TOC",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-STEAM"
+    },
+    {
+      "src": "GME-MAFIA-TOC",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    },
+    {
+      "src": "GME-MAFIA-TOC",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-ACTION-ADV"
+    },
+    {
+      "src": "GME-PHASE10-WEB",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-KILNFIRE"
+    },
+    {
+      "src": "GME-PHASE10-WEB",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-SELF"
+    },
+    {
+      "src": "GME-PHASE10-WEB",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-WEB"
+    },
+    {
+      "src": "GME-PHASE10-WEB",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-CARD-MP"
+    },
+    {
+      "src": "GME-PHASE10-WEB",
+      "rel": "BUILT_IN",
+      "dst": "PRJ-PHASE10-ONLINE"
+    }
+  ]
+}

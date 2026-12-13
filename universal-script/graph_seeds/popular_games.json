@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "label": "Game",
+      "id": "GME-ELDEN-RING",
+      "props": {
+        "title": "Elden Ring",
+        "release_year": 2022
+      }
+    },
+    {
+      "label": "Game",
+      "id": "GME-CYBERPUNK-2077",
+      "props": {
+        "title": "Cyberpunk 2077",
+        "release_year": 2020
+      }
+    },
+    {
+      "label": "Game",
+      "id": "GME-BG3",
+      "props": {
+        "title": "Baldur's Gate 3",
+        "release_year": 2023
+      }
+    },
+    {
+      "label": "Game",
+      "id": "GME-SLAY-SPIRE",
+      "props": {
+        "title": "Slay the Spire",
+        "release_year": 2019
+      }
+    },
+    {
+      "label": "Game",
+      "id": "GME-HADES2",
+      "props": {
+        "title": "Hades II",
+        "release_year": 2024
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-FROMSOFTWARE",
+      "props": {
+        "name": "FromSoftware",
+        "hq": "Tokyo, Japan"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-CDPR",
+      "props": {
+        "name": "CD Projekt Red",
+        "hq": "Warsaw, Poland"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-LARIAN",
+      "props": {
+        "name": "Larian Studios",
+        "hq": "Ghent, Belgium"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-MEGACRIT",
+      "props": {
+        "name": "Mega Crit",
+        "hq": "Seattle, WA"
+      }
+    },
+    {
+      "label": "Developer",
+      "id": "DEV-SUPERGIANT",
+      "props": {
+        "name": "Supergiant Games",
+        "hq": "San Francisco, CA"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-BANDAI",
+      "props": {
+        "name": "Bandai Namco Entertainment"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-CDPR",
+      "props": {
+        "name": "CD Projekt"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-LARIAN",
+      "props": {
+        "name": "Larian Studios"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-MEGACRIT",
+      "props": {
+        "name": "Mega Crit"
+      }
+    },
+    {
+      "label": "Publisher",
+      "id": "PUB-SUPERGIANT",
+      "props": {
+        "name": "Supergiant Games"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-ACTION-RPG",
+      "props": {
+        "name": "Open-World Action RPG"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-CRPG",
+      "props": {
+        "name": "Tactical CRPG"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-ROGUELIKE-DECK",
+      "props": {
+        "name": "Roguelike Deckbuilder"
+      }
+    },
+    {
+      "label": "Genre",
+      "id": "GEN-ACTION-ROGUELIKE",
+      "props": {
+        "name": "Action Roguelike"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-PC-STEAM",
+      "props": {
+        "name": "PC (Steam)"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-DECK-OLED",
+      "props": {
+        "name": "Steam Deck OLED"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-PS5",
+      "props": {
+        "name": "PlayStation 5"
+      }
+    },
+    {
+      "label": "Platform",
+      "id": "PLT-SWITCH",
+      "props": {
+        "name": "Nintendo Switch"
+      }
+    },
+    {
+      "label": "Engine",
+      "id": "ENG-FROMSOFT-PROP",
+      "props": {
+        "name": "FromSoftware Proprietary Engine"
+      }
+    },
+    {
+      "label": "Engine",
+      "id": "ENG-REDENGINE",
+      "props": {
+        "name": "REDengine 4"
+      }
+    },
+    {
+      "label": "Engine",
+      "id": "ENG-DIVINITY4",
+      "props": {
+        "name": "Divinity 4.0 Engine"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-FROMSOFTWARE"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-BANDAI"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-ACTION-RPG"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "BUILT_WITH_ENGINE",
+      "dst": "ENG-FROMSOFT-PROP"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PC-STEAM"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    },
+    {
+      "src": "GME-ELDEN-RING",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PS5"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-CDPR"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-CDPR"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-ACTION-RPG"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "BUILT_WITH_ENGINE",
+      "dst": "ENG-REDENGINE"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PC-STEAM"
+    },
+    {
+      "src": "GME-CYBERPUNK-2077",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-LARIAN"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-LARIAN"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-CRPG"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "BUILT_WITH_ENGINE",
+      "dst": "ENG-DIVINITY4"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PC-STEAM"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    },
+    {
+      "src": "GME-BG3",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PS5"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-MEGACRIT"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-MEGACRIT"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-ROGUELIKE-DECK"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PC-STEAM"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    },
+    {
+      "src": "GME-SLAY-SPIRE",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-SWITCH"
+    },
+    {
+      "src": "GME-HADES2",
+      "rel": "DEVELOPED_BY",
+      "dst": "DEV-SUPERGIANT"
+    },
+    {
+      "src": "GME-HADES2",
+      "rel": "PUBLISHED_BY",
+      "dst": "PUB-SUPERGIANT"
+    },
+    {
+      "src": "GME-HADES2",
+      "rel": "BELONGS_TO_GENRE",
+      "dst": "GEN-ACTION-ROGUELIKE"
+    },
+    {
+      "src": "GME-HADES2",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-PC-STEAM"
+    },
+    {
+      "src": "GME-HADES2",
+      "rel": "AVAILABLE_ON",
+      "dst": "PLT-DECK-OLED"
+    }
+  ]
+}

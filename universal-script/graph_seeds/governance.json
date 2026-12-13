@@ -1,0 +1,248 @@
+{
+  "nodes": [
+    {
+      "label": "Policy",
+      "id": "POL-MRM-04",
+      "props": {
+        "title": "Model Risk & Lineage Standard",
+        "version": "2.1"
+      }
+    },
+    {
+      "label": "Control",
+      "id": "CTL-LINEAGE-01",
+      "props": {
+        "name": "End-to-End Data & Feature Lineage",
+        "category": "Lineage"
+      }
+    },
+    {
+      "label": "Control",
+      "id": "CTL-DRIFT-02",
+      "props": {
+        "name": "Production Drift & Fallback Alerting",
+        "category": "Monitoring"
+      }
+    },
+    {
+      "label": "Control",
+      "id": "CTL-ACCESS-03",
+      "props": {
+        "name": "Classification & Access Boundary",
+        "category": "Security"
+      }
+    },
+    {
+      "label": "System",
+      "id": "SYS-RAG-API",
+      "props": {
+        "name": "Advisory Retrieval Service",
+        "tier": "Tier-1",
+        "runtime": "Container"
+      }
+    },
+    {
+      "label": "System",
+      "id": "SYS-INGEST-01",
+      "props": {
+        "name": "Market & Policy Ingestion Pipeline",
+        "tier": "Tier-1",
+        "runtime": "Batch/Event"
+      }
+    },
+    {
+      "label": "Dataset",
+      "id": "DS-CORP-POLICIES",
+      "props": {
+        "name": "Approved Policy & Procedure Corpus",
+        "classification": "Internal"
+      }
+    },
+    {
+      "label": "Dataset",
+      "id": "DS-CHUNKS-VEC",
+      "props": {
+        "name": "Indexed Document Chunks",
+        "classification": "Internal"
+      }
+    },
+    {
+      "label": "Dataset",
+      "id": "DS-AUDIT-LOGS",
+      "props": {
+        "name": "Retrieval & Inference Trace Logs",
+        "classification": "Restricted"
+      }
+    },
+    {
+      "label": "Team",
+      "id": "TEAM-AIGOV",
+      "props": {
+        "name": "AI Governance & Model Risk",
+        "domain": "Governance"
+      }
+    },
+    {
+      "label": "Team",
+      "id": "TEAM-DATAENG",
+      "props": {
+        "name": "Enterprise Data Platform Engineering",
+        "domain": "Data Engineering"
+      }
+    },
+    {
+      "label": "Team",
+      "id": "TEAM-AIPLAT",
+      "props": {
+        "name": "Applied AI Platform Team",
+        "domain": "AI Engineering"
+      }
+    },
+    {
+      "label": "Risk",
+      "id": "RSK-HALLUCINATION-01",
+      "props": {
+        "name": "Fabricated Policy Guidance",
+        "severity": "High"
+      }
+    },
+    {
+      "label": "Risk",
+      "id": "RSK-STALE-DATA-02",
+      "props": {
+        "name": "Stale Index Blindness",
+        "severity": "Medium"
+      }
+    },
+    {
+      "label": "Risk",
+      "id": "RSK-UNAUTH-EXPOSURE-03",
+      "props": {
+        "name": "Over-Broad Context Retrieval",
+        "severity": "High"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "POL-MRM-04",
+      "rel": "ENFORCES",
+      "dst": "CTL-LINEAGE-01"
+    },
+    {
+      "src": "POL-MRM-04",
+      "rel": "ENFORCES",
+      "dst": "CTL-DRIFT-02"
+    },
+    {
+      "src": "POL-MRM-04",
+      "rel": "ENFORCES",
+      "dst": "CTL-ACCESS-03"
+    },
+    {
+      "src": "CTL-LINEAGE-01",
+      "rel": "APPLIES_TO",
+      "dst": "SYS-RAG-API"
+    },
+    {
+      "src": "CTL-LINEAGE-01",
+      "rel": "APPLIES_TO",
+      "dst": "SYS-INGEST-01"
+    },
+    {
+      "src": "CTL-LINEAGE-01",
+      "rel": "APPLIES_TO",
+      "dst": "DS-AUDIT-LOGS"
+    },
+    {
+      "src": "CTL-DRIFT-02",
+      "rel": "APPLIES_TO",
+      "dst": "SYS-RAG-API"
+    },
+    {
+      "src": "CTL-ACCESS-03",
+      "rel": "APPLIES_TO",
+      "dst": "SYS-RAG-API"
+    },
+    {
+      "src": "CTL-ACCESS-03",
+      "rel": "APPLIES_TO",
+      "dst": "DS-CHUNKS-VEC"
+    },
+    {
+      "src": "SYS-INGEST-01",
+      "rel": "READS_FROM",
+      "dst": "DS-CORP-POLICIES"
+    },
+    {
+      "src": "SYS-INGEST-01",
+      "rel": "WRITES_TO",
+      "dst": "DS-CHUNKS-VEC"
+    },
+    {
+      "src": "SYS-RAG-API",
+      "rel": "READS_FROM",
+      "dst": "DS-CHUNKS-VEC"
+    },
+    {
+      "src": "SYS-RAG-API",
+      "rel": "WRITES_TO",
+      "dst": "DS-AUDIT-LOGS"
+    },
+    {
+      "src": "SYS-RAG-API",
+      "rel": "DEPENDS_ON",
+      "dst": "SYS-INGEST-01"
+    },
+    {
+      "src": "TEAM-AIGOV",
+      "rel": "OWNS",
+      "dst": "POL-MRM-04"
+    },
+    {
+      "src": "TEAM-AIGOV",
+      "rel": "OWNS",
+      "dst": "DS-CORP-POLICIES"
+    },
+    {
+      "src": "TEAM-DATAENG",
+      "rel": "OWNS",
+      "dst": "SYS-INGEST-01"
+    },
+    {
+      "src": "TEAM-AIPLAT",
+      "rel": "OWNS",
+      "dst": "SYS-RAG-API"
+    },
+    {
+      "src": "TEAM-AIPLAT",
+      "rel": "OWNS",
+      "dst": "DS-CHUNKS-VEC"
+    },
+    {
+      "src": "TEAM-AIPLAT",
+      "rel": "OWNS",
+      "dst": "DS-AUDIT-LOGS"
+    },
+    {
+      "src": "CTL-LINEAGE-01",
+      "rel": "MITIGATES",
+      "dst": "RSK-HALLUCINATION-01"
+    },
+    {
+      "src": "CTL-DRIFT-02",
+      "rel": "MITIGATES",
+      "dst": "RSK-HALLUCINATION-01"
+    },
+    {
+      "src": "CTL-DRIFT-02",
+      "rel": "MITIGATES",
+      "dst": "RSK-STALE-DATA-02"
+    },
+    {
+      "src": "CTL-ACCESS-03",
+      "rel": "MITIGATES",
+      "dst": "RSK-UNAUTH-EXPOSURE-03"
+    }
+  ]
+}
